@@ -1,0 +1,29 @@
+# Compiled C artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Debugging and profiling output
+*.dSYM/
+*.pdb
+*.ilk
+*.prof
+*.gcda
+*.gcno
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Build directories
+build/
+cmake-build-*/
